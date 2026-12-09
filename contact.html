@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & Pre-Orders | North Star Bakery</title>
+</head>
+<body>
+  <header>
+    <img src="Bakery_content/bakery-logo_c.png" alt="North Star Bakery logo featuring a bread loaf with a wheat stalk">
+    <nav aria-label="Main Navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Pre-Orders & Bakery Inquiries</h1>
+    <p>Reserve loaves for weekday pickup, plan pastries for a family gathering, or ask our bakers a question using the form below.</p>
+
+    <section>
+      <h2>Location & Hours of Operation</h2>
+      <p><strong>Address:</strong> 412 Maple Street, Northside District</p>
+      <p><strong>Phone:</strong> (555) 234-8910</p>
+      <ul>
+        <li>Tuesday – Friday: 6:30 AM – 6:00 PM</li>
+        <li>Saturday – Sunday: 7:00 AM – 4:00 PM</li>
+        <li>Monday: Closed</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Request Form</h2>
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Your Contact & Pickup Information</legend>
+
+          <p>
+            <label for="customer-name">Full Name:</label><br>
+            <input type="text" id="customer-name" name="customer_name" required>
+          </p>
+
+          <p>
+            <label for="customer-email">Email Address:</label><br>
+            <input type="email" id="customer-email" name="customer_email" required>
+          </p>
+
+          <p>
+            <label for="pickup-date">Preferred Pickup Date:</label><br>
+            <input type="date" id="pickup-date" name="pickup_date" required>
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Order or Inquiry Details</legend>
+
+          <p>
+            <label for="request-type">Request Type:</label><br>
+            <select id="request-type" name="request_type" required>
+              <option value="">-- Please choose an option --</option>
+              <option value="pre-order">Bread or Pastry Pre-Order</option>
+              <option value="event-order">Event or Catering Inquiry</option>
+              <option value="general-question">General Question</option>
+            </select>
+          </p>
+
+          <p>
+            <label for="item-details">Item Details & Quantities:</label><br>
+            <textarea id="item-details" name="item_details" rows="4" cols="45" required></textarea>
+          </p>
+
+          <p>
+            <label for="allergy-notes">Allergy or Dietary Notes (Optional):</label><br>
+            <textarea id="allergy-notes" name="allergy_notes" rows="3" cols="45"></textarea>
+          </p>
+        </fieldset>
+
+        <p>
+          <button type="submit">Send Request</button>
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>2026 North Star Bakery. Handmade daily with local grains.</p>
+  </footer>
+</body>
+</html>
