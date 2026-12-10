@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Products | North Star Bakery</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
   <header>
@@ -50,7 +51,15 @@
         <li><strong>Dark Chocolate Espresso Cake ($42.00 – $65.00):</strong> Rich cocoa cake finished with whipped icing, available for 48-hour pre-order.</li>
       </ul>
     </section>
-  </main>
+  <section id="pickup-feature">
+  <h2>Pickup List Builder</h2>
+  <p>Select items below to build your pickup list. Items saved: <strong id="pickup-count">0</strong> | Estimated total: <strong id="pickup-total">$0.00</strong></p>
+  <div id="bakery-menu-controls"></div>
+  <h3>Your Saved Pickup Items</h3>
+  <div id="pickup-list-container"></div>
+</section>
+
+</main>
 
   <footer>
     <p>2026 North Star Bakery. Handmade daily with local grains.</p>
